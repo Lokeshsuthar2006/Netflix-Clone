@@ -1,0 +1,327 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: black;
+  color: white;
+}
+
+/* Main background */
+.main {
+  background-image: url("assets/images/bg.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  position: relative;
+}
+
+.main .box {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.7); /* overlay */
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 4rem;
+  position: relative;
+  z-index: 10;
+}
+
+nav img {
+  width: 150px;
+  height: auto;
+}
+
+nav button {
+  font-size: 1rem;
+  padding: 0.6rem 1.2rem;
+  margin-left: 1rem;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+.lang {
+  background-color: black;
+  color: white;
+  border: 1px solid white;
+}
+
+.Sign {
+  background-color: red;
+  color: white;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  z-index: 10;
+  height: calc(100vh - 80px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.hero h4 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero h6 {
+  font-size: 1rem;
+  font-weight: 400;
+  margin-bottom: 1.5rem;
+}
+
+/* Email form */
+.email {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  width: 100%;
+  max-width: 800px;
+}
+
+.email input {
+  flex: 1;
+  min-width: 250px;
+  padding: 1rem;
+  font-size: 1rem;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  background-color: rgb(15, 15, 15);
+  color: white;
+}
+
+.email button {
+  background-color: red;
+  color: white;
+  font-size: 1.2rem;
+  padding: 1rem 1.5rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.reasons{
+    background-color: black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    padding:50px 5%;
+    border-top: 4px solid #e50914;
+    box-shadow: 0 -2px 20px rgba(229, 9, 20, 0.7);
+    z-index: 2;
+    
+}
+.reasons h2{
+    margin: 30px;
+    font-size: 1.5em ;
+}
+.reasons-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit , minmax(220px,1fr));
+    gap: 20px ;
+
+}
+.cards{
+    background-color: #1a1a2e;
+    border-radius: 18px;
+    padding: 10px;
+    text-align: left;
+    transition: transform  0.5s  ease , background 0.5s ease;
+}
+.cards h3{
+    font-size: 1.3rem;
+    margin: 10px;
+}
+.cards p{
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #ccc;
+    margin: 10px;
+    font-family: sans-serif;
+}
+
+.Asked-question{
+    background-color: black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 50px 5%;
+}
+.Asked-question h2{
+    margin: 30px;
+    font-size: 1.5em;
+}
+.question_container{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+.question{
+    background-color: #222222;
+    margin: 10px 20px;
+    padding: 20px;
+    border-radius: 2px;
+    text-align: left;
+
+}
+.question h3{
+    font-size: 1.3rem;
+    margin: 10px;
+}
+.final{
+    height: 50vh;
+    text-align: center;
+    position: relative;
+    line-height: 1.5rem ;
+}
+.final h6{
+    font-size: 0.8rem;
+    padding-bottom: 8px;
+}
+.final ending{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 100%;
+    max-width: 800px;
+}
+.final p{
+    text-align: left;
+    margin: 5px 50px ;
+    padding: 30px;
+}
+.final h5{
+    text-align: left;
+    margin:0px 50px ;
+    padding: 0px 30px;
+    
+}
+.last{
+    text-align: left;
+    margin: 5px 50px;
+    padding: 30px;
+}
+
+.ending input {
+  flex: 1;
+  min-width: 450px;
+  padding: 1rem;
+  font-size: 1rem;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  background-color: rgb(15, 15, 15);
+  color: white;
+}
+
+.ending button {
+  background-color: red;
+  color: white;
+  font-size: 1rem;
+  padding: 1rem ;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+
+
+
+
+
+
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  nav {
+    padding: 1rem 2rem;
+  }
+
+  nav img {
+    width: 100px;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero h4 {
+    font-size: 1.2rem;
+  }
+
+  .hero h6 {
+    font-size: 1rem;
+  }
+
+  .email {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .email input,
+  .email button {
+    width: 100%;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  nav {
+    padding: 1rem;
+  }
+
+  nav img {
+    width: 80px;
+  }
+
+  .hero h1 {
+    font-size: 1.5rem;
+  }
+
+  .hero h4 {
+    font-size: 1rem;
+  }
+
+  .hero h6 {
+    font-size: 0.9rem;
+  }
+
+  .email input,
+  .email button {
+    font-size: 0.9rem;
+    padding: 0.8rem;
+  }
+}
+
+
+
+
